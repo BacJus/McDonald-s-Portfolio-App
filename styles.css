@@ -1,0 +1,45 @@
+body{
+    background-color: rgb(238, 229, 99) !important;
+}
+
+.header{
+    background: #d62300;
+    color: #ffc72c;
+    padding: 30px;
+}
+
+.button-container .btn{
+    width: 150px;
+    padding: 15px;
+}
+
+.carousel-item img{
+    height: 300px;
+    object-fit: cover;
+}
+
+.ron{
+    width: 100px;
+    margin-top: 20px;
+}
+
+.accordion {
+    margin-top: 10px;
+}
+
+.button-container h4{
+    margin-bottom: 20px;
+}
+
+.btn-primary{
+    background-color: #d62300 !important;
+    border: none;
+}
+
+.btn-primary:hover{
+    background-color: #a61b00 !important;
+}
+
+.carousel-caption h2, .carousel-caption{
+    color: #e0e0e0 !important;
+}
